@@ -29,19 +29,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-<<<<<<< HEAD
-        "lastModified": 1796635704,
-        "narHash": "sha256-cbRRXdwLBYkGL74keUyH8rI2I1B1KojfXG3PHWXWqok=",
-        "owner": "nlewo",
-        "repo": "comin",
-        "rev": "547a10f3a3ff24c776425bc518f06c778de06d89",
-=======
         "lastModified": 1797353005,
         "narHash": "sha256-uT+aFwo3/kOimUp6GQn3gjkMdZm6pBCFj3wAaVHo5SE=",
         "owner": "nlewo",
         "repo": "comin",
         "rev": "fdc631cb98a9416440f9571205e1a3ce70178c4b",
->>>>>>> 4ce90e3 (Update)
         "type": "github"
       },
       "original": {
